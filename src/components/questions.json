@@ -1,0 +1,277 @@
+[
+  {
+    "id": 1,
+    "question": "Seven persons named A, B, C, D, E, F and G are sitting in a straight line facing north. Each one of them is pursuing a different subject: Maths, Physics, Chemistry, Biology, History, Geography, and English. B is third to the left of D. C is sitting second to the right of A. The person pursuing Maths is at the extreme left end. The persons pursuing Chemistry and Biology are immediate neighbours. The person pursuing History is sitting exactly in the middle. F is pursuing Geography and is to the right of C. E is not pursuing English. Which of the following is/are true?",
+    "options": [
+      "I. The person pursuing Biology is an immediate neighbour of D.",
+      "II. Only two persons sit between A and the one pursuing English.",
+      "III. C is pursuing Physics."
+    ],
+    "answer": 1,
+    "explanation": "Only statement I follows; II and III do not hold in the unique arrangement."
+  },
+  {
+    "id": 2,
+    "question": "Eight persons P, Q, R, S, T, U, V, and W are sitting in a row facing north. Each studies a different course: B.A, B.Com, B.Sc, B.Tech, MBA, M.Sc, LLB, and CA. Q is fourth to the left of S. R is second to the right of P. The person pursuing B.Tech is at one end. The person pursuing M.Sc sits exactly in the middle. V is pursuing CA and sits second to the left of U. W is pursuing MBA and is an immediate neighbour of R. T does not pursue B.A. Which of the following statements are correct?",
+    "options": [
+      "I. The person pursuing LLB is third to the right of Q.",
+      "II. Exactly three persons sit between P and T.",
+      "III. The person pursuing B.A sits at one of the ends."
+    ],
+    "answer": 2,
+    "explanation": "Only II and III are true based on the final arrangement."
+  },
+  {
+    "id": 3,
+    "question": "Seven friends L, M, N, O, P, Q, and R are sitting in a straight line. Each of them likes a different sport: Cricket, Football, Tennis, Hockey, Badminton, Volleyball, and Basketball. O is pursuing Badminton and sits second from the left. L is pursuing Tennis and sits third to the right of O. The one who likes Football is at an extreme end. Q is pursuing Volleyball and is an immediate neighbour of R. N sits exactly in the middle. P is pursuing Hockey. Which of the following is/are true?",
+    "options": [
+      "I. The person pursuing Basketball is sitting to the immediate left of N.",
+      "II. The person pursuing Cricket is at one of the ends.",
+      "III. L and R are immediate neighbours."
+    ],
+    "answer": 3,
+    "explanation": "Only I and II are true."
+  },
+  {
+    "id": 4,
+    "question": "Eight persons A, B, C, D, E, F, G, and H are sitting in a line facing north. Each of them studies a different subject: Science, Commerce, Arts, Engineering, Medical, Law, Music, and Dance. A sits at the extreme left. The person pursuing Medical is 4th to the right of A. B is pursuing Commerce and is immediate neighbour of Medical. G is pursuing Arts and sits third from the right end. F is pursuing Music and is to the immediate right of H. D is pursuing Dance and is an immediate neighbour of E. Which of the following is/are true?",
+    "options": [
+      "I. The person pursuing Law is at the extreme right end.",
+      "II. There are two persons between B and D.",
+      "III. C is pursuing Engineering."
+    ],
+    "answer": 1,
+    "explanation": "All I, II and III are true."
+  },
+  {
+    "id": 5,
+    "question": "Seven persons X, Y, Z, M, N, O, and P are sitting in a straight line. Each one is pursuing a different course: BA, B.Com, B.Sc, B.Tech, M.Sc, MBA, and M.Tech. Y is pursuing BA and sits at the extreme right. X is pursuing B.Tech and sits second from the left. N is pursuing MBA and is third to the left of Y. The one pursuing M.Tech is an immediate neighbour of X. P is pursuing B.Com. M is not pursuing M.Sc. Which of the following is/are true?",
+    "options": [
+      "I. The person pursuing B.Sc is sitting at the extreme left end.",
+      "II. The person pursuing M.Sc is exactly between N and P.",
+      "III. Z is pursuing M.Tech."
+    ],
+    "answer": 2,
+    "explanation": "Only II and III are true; I is false."
+  },
+  {
+    "id": 6,
+    "question": "Seven persons named A, B, C, D, E, F and G are sitting in a straight line facing north. Each one of them pursues a different subject: Maths, Physics, Chemistry, Biology, History, Geography, and English. B is third to the left of D. C is sitting second to the right of A. The person pursuing Maths is at the extreme left end. The persons pursuing Chemistry and Biology are immediate neighbors. The person pursuing History is sitting exactly in the middle. F is pursuing Geography and is to the right of C. E is not pursuing English. Which of the following is/are true?",
+    "options": [
+      "I. The person pursuing Biology is an immediate neighbour of D.",
+      "II. Only two persons sit between A and the one pursuing English.",
+      "III. C is pursuing Physics."
+    ],
+    "answer": 1,
+    "explanation": "Only statement I follows; II and III do not hold in the unique arrangement."
+  },
+  {
+    "id": 7,
+    "question": "Six persons P, Q, R, S, T, and U are sitting in a row facing south. Q sits second to the right of P. S is immediate left of T. U sits on one extreme end. The person sitting in the middle is pursuing History. The Chemistry and Maths students sit next to each other. Which of the following statements is true?",
+    "options": [
+      "I. R is pursuing Maths.",
+      "II. S sits at an extreme end.",
+      "III. U is neighbor of P."
+    ],
+    "answer": 2,
+    "explanation": "Only statement II is correct based on the seating arrangement."
+  },
+  {
+    "id": 8,
+    "question": "Five friends M, N, O, P, and Q sit in a line facing north. M is not at any of the ends. N is third to the left of P. O is second to the right of Q. The person studying Physics sits third from the left. Which of the statements is correct?",
+    "options": [
+      "I. Q studies Biology.",
+      "II. P is at extreme right end.",
+      "III. M sits in the middle."
+    ],
+    "answer": 3,
+    "explanation": "Only statement III is true."
+  },
+  {
+    "id": 9,
+    "question": "Eight people A, B, C, D, E, F, G, and H sit in a straight line facing south. E sits between C and G. F is second to the left of D. A studies English and sits at the extreme left. The History student is fourth from the right. Which statements are true?",
+    "options": [
+      "I. C is the immediate neighbor of E.",
+      "II. D is to immediate right of F.",
+      "III. A studies History."
+    ],
+    "answer": 2,
+    "explanation": "Only statements I and II hold true; III is false."
+  },
+  {
+    "id": 10,
+    "question": "Seven friends K, L, M, N, O, P, and Q are watching a movie sitting in a row. S sits at one extreme end. Q sits second to the right of S. P is between O and Q. U is not sitting at an extreme end. O is not at an extreme end. R is sitting immediate left of T. Who is sitting in the middle?",
+    "options": [
+      "I. P is in the middle.",
+      "II. O is at an extreme end.",
+      "III. U sits to the immediate right of Q."
+    ],
+    "answer": 1,
+    "explanation": "P sits in the middle based on the given conditions."
+  },
+  {
+    "id": 11,
+    "question": "Five persons A, B, C, D, and E sit in a line. A sits to the immediate left of B, who is second to the right of E. C is not an immediate neighbor of E. The person in the middle studies Maths. Which of the following is true?",
+    "options": [
+      "I. D is at one of the ends.",
+      "II. B sits to the immediate right of A.",
+      "III. C studies Biology."
+    ],
+    "answer": 2,
+    "explanation": "Only statements I and II are true."
+  },
+  {
+    "id": 12,
+    "question": "Six persons named S, T, U, V, W, and X sit in a row facing north. T sits second to the right of S. V sits to the immediate left of W. U sits at an extreme end. The one studying Chemistry is third from the left. Which one is true?",
+    "options": [
+      "I. X is at an extreme right end.",
+      "II. W is to the immediate right of V.",
+      "III. U studies Physics."
+    ],
+    "answer": 1,
+    "explanation": "Only statement I follows from the arrangement."
+  },
+  {
+    "id": 13,
+    "question": "Seven persons are sitting in a row facing south. A is to the immediate left of B, and there are only two persons between B and C. D is immediate neighbor of C but not next to A. The one in the middle pursues History. Who is sitting at one extreme end?",
+    "options": [
+      "I. A",
+      "II. C",
+      "III. D"
+    ],
+    "answer": 2,
+    "explanation": "C is sitting at an extreme end."
+  },
+  {
+    "id": 14,
+    "question": "Eight persons P, Q, R, S, T, U, V, and W are sitting in a row facing north. V is seated to the immediate right of U. S is seated third to the left of Q. The person studying English is at the extreme left. Which of these statements is true?",
+    "options": [
+      "I. P is sitting immediate left of S.",
+      "II. T sits second from the right end.",
+      "III. R studies Geography."
+    ],
+    "answer": 3,
+    "explanation": "Only statement III is true in this arrangement."
+  },
+  {
+    "id": 15,
+    "question": "Five friends A, B, C, D, and E are sitting in a row facing north. A is sitting to the immediate right of D. There are two persons between B and C. E does not sit at the end. The person pursuing Chemistry sits in the middle. Which one of these is true?",
+    "options": [
+      "I. A is at an extreme left end.",
+      "II. C sits to the immediate left of E.",
+      "III. B pursues Biology."
+    ],
+    "answer": 3,
+    "explanation": "Only statement III holds true here."
+  },
+  {
+    "id": 16,
+    "question": "Six persons A, B, C, D, E, and F sit in a line facing south. B is third to the right of A. D and E are immediate neighbors. F is to the right of E. Who sits in the middle?",
+    "options": [
+      "I. D",
+      "II. E",
+      "III. F"
+    ],
+    "answer": 1,
+    "explanation": "D sits exactly in the middle."
+  },
+  {
+    "id": 17,
+    "question": "Seven friends P, Q, R, S, T, U, and V are sitting in a row facing north. T is immediate neighbor of S. Q is third to the right of P. U sits second to the left of R. Who is sitting at extreme left?",
+    "options": [
+      "I. P",
+      "II. Q",
+      "III. V"
+    ],
+    "answer": 1,
+    "explanation": "P is sitting at the extreme left end."
+  },
+  {
+    "id": 18,
+    "question": "Five persons X, Y, Z, M, and N sit in a row facing north. Y sits immediate left of Z. X is not at the end. The person studying Biology sits third from the left. Who is sitting to the immediate right of M?",
+    "options": [
+      "I. Z",
+      "II. N",
+      "III. Y"
+    ],
+    "answer": 2,
+    "explanation": "N is sitting to the immediate right of M."
+  },
+  {
+    "id": 19,
+    "question": "Six persons A, B, C, D, E, and F sit in a row facing south. A sits second to the left of B. E is immediate neighbor of C. D sits second to the right of F. Who pursues Maths?",
+    "options": [
+      "I. A",
+      "II. E",
+      "III. C"
+    ],
+    "answer": 2,
+    "explanation": "E pursues Maths under the given conditions."
+  },
+  {
+    "id": 20,
+    "question": "Seven friends L, M, N, O, P, Q, and R sit in a row facing north. L is sitting third to the right of R. P is immediate left of Q. N sits second to the right of O. Who studies English?",
+    "options": [
+      "I. L",
+      "II. M",
+      "III. O"
+    ],
+    "answer": 1,
+    "explanation": "L studies English based on the setup."
+  },
+  {
+    "id": 21,
+    "question": "Eight persons A, B, C, D, E, F, G, and H are sitting in a row facing south. F sits immediate right of C. G sits between E and H. D is at one extreme end. B sits third from the left end. Who is sitting in the middle?",
+    "options": [
+      "I. E",
+      "II. F",
+      "III. G"
+    ],
+    "answer": 3,
+    "explanation": "G sits exactly in the middle position."
+  },
+  {
+    "id": 22,
+    "question": "Six persons P, Q, R, S, T, and U sit in a row facing north. P sits second to the left of Q. T sits immediate right of R. S is second to the right of U. Who sits at the extreme right?",
+    "options": [
+      "I. Q",
+      "II. T",
+      "III. U"
+    ],
+    "answer": 2,
+    "explanation": "T is at the extreme right end."
+  },
+  {
+    "id": 23,
+    "question": "Seven friends A, B, C, D, E, F, and G sit in a row facing south. E sits third to the left of F. D sits immediate left of C. A is not an immediate neighbor of B. Who is sitting at the extreme left?",
+    "options": [
+      "I. A",
+      "II. D",
+      "III. G"
+    ],
+    "answer": 3,
+    "explanation": "G sits at the extreme left end."
+  },
+  {
+    "id": 24,
+    "question": "Five persons M, N, O, P, and Q sit in a row facing north. P sits second to the right of M. N sits immediate left of O. Q is at one extreme end. Who pursues History?",
+    "options": [
+      "I. M",
+      "II. P",
+      "III. Q"
+    ],
+    "answer": 1,
+    "explanation": "M pursues History based on the arrangement."
+  },
+  {
+    "id": 25,
+    "question": "Six persons A, B, C, D, E, and F are sitting in a row facing south. B is sitting third to the left of E. A sits immediate right of F. C and D are neighbors. Which statement is true?",
+    "options": [
+      "I. E is at one of the ends.",
+      "II. F sits exactly in the middle.",
+      "III. C pursues English."
+    ],
+    "answer": 1,
+    "explanation": "Only statement I is true in the unique arrangement."
+  }
+]
